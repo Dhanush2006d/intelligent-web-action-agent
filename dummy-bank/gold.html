@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Buy Gold</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Buy Digital Gold</h2>
+
+  <input id="amount" placeholder="Amount in ₹">
+
+  <button onclick="buy()">Buy</button>
+
+  <div class="loader" id="loader">Buying...</div>
+  <div class="success" id="success"></div>
+</div>
+
+<script>
+function buy() {
+  document.getElementById("loader").style.display = "block";
+
+  setTimeout(() => {
+    document.getElementById("loader").style.display = "none";
+    document.getElementById("success").innerText =
+      "Gold Purchased Successfully";
+  }, 2000);
+}
+</script>
+
+</body>
+</html>

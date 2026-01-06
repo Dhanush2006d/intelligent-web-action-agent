@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bill Payment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2 id="bill-title">Pay Electricity Bill</h2>
+
+  <input id="amount" placeholder="Enter amount">
+
+  <button id="payBtn" onclick="pay()">Pay Now</button>
+
+  <div class="loader" id="loader">Processing...</div>
+  <div class="success" id="success"></div>
+</div>
+
+<script>
+// simulate button movement
+document.getElementById("payBtn").style.marginLeft =
+  Math.floor(Math.random() * 80) + "px";
+
+function pay() {
+  document.getElementById("loader").style.display = "block";
+
+  setTimeout(() => {
+    document.getElementById("loader").style.display = "none";
+    document.getElementById("success").innerText =
+      "Payment Successful";
+  }, 4000);
+}
+</script>
+
+</body>
+</html>
